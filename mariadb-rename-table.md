@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T00:48:00+07:00
+date: 29-12-2026
 title: RENAME TABLE
 group: MariaDB
 sorts: 2
@@ -16,7 +16,7 @@ Beberapa nama dapat diubah dalam satu pernyataan sesuai urutan yang ditulis. Jik
 
 ## Attribute
 
-### Syntax
+Syntax
 
 ```sql
 RENAME TABLE[S] [IF EXISTS] tbl_name
@@ -27,14 +27,14 @@ RENAME TABLE[S] [IF EXISTS] tbl_name
 
 Huruf `S` pada `TABLES` tidak berpengaruh, baik untuk satu maupun beberapa tabel.
 
-### Klausa
+Klausa
 
 | Klausa | Fungsi |
 | --- | --- |
 | `IF EXISTS` | Tidak menampilkan error jika tabel yang akan diubah namanya tidak ada |
 | `WAIT` / `NOWAIT` | Mengatur batas waktu tunggu lock |
 
-### Mengganti tabel dengan tabel kosong
+Mengganti tabel dengan tabel kosong
 
 Dengan asumsi `backup_table` belum ada:
 
@@ -43,7 +43,7 @@ CREATE TABLE new_table (...);
 RENAME TABLE old_table TO backup_table, new_table TO old_table;
 ```
 
-### Batasan memindahkan antardatabase
+Batasan memindahkan antardatabase
 
 Kedua database harus berada dalam filesystem yang sama.
 
@@ -52,7 +52,7 @@ Kedua database harus berada dalam filesystem yang sama.
 | Tabel memiliki trigger | `ERROR 1435 (HY000): Trigger in wrong schema` |
 | Memindahkan view | `ERROR 1450 (HY000): Changing schema from 'old_db' to 'new_db' is not allowed.` |
 
-### Atomic RENAME TABLE
+Atomic RENAME TABLE
 
 Jika terjadi crash saat proses berlangsung, misalnya server mati atau listrik padam, seluruh tabel kembali ke nama semula dan perubahan pada berkas trigger juga dibatalkan.
 
@@ -116,10 +116,8 @@ Menjalankan `RENAME TABLE` memerlukan hak akses `ALTER` dan `DROP` pada tabel as
 
 ## Compability
 
-| Fitur | Kompatibilitas |
-| --- | --- |
-| Atomic `RENAME TABLE` | Sebagian besar storage engine, termasuk InnoDB, MyRocks, MyISAM, dan Aria |
+Atomic `RENAME TABLE` : Sebagian besar storage engine, termasuk InnoDB, MyRocks, MyISAM, dan Aria |
 
 ## Reference
 
----
+Rename table. (2026, June 11). Mariadb.Com; MariaDB Documentation. https://mariadb.com/docs/server/reference/sql-statements/data-definition/rename-table
