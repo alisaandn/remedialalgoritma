@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T00:48:00+07:00
+date: 29-12-2026
 title: ALTER TABLE
 group: MariaDB
 sorts: 1
@@ -18,8 +18,7 @@ Saat menambahkan indeks `UNIQUE` pada kolom yang memiliki nilai duplikat, muncul
 
 ## Attribute
 
-### Spesifikasi perubahan
-
+**Spesifikasi perubahan**
 | Klausa | Fungsi |
 | --- | --- |
 | `ADD COLUMN` | Menambahkan kolom; `FIRST` atau `AFTER` mengatur posisinya |
@@ -133,17 +132,14 @@ Menjalankan `ALTER TABLE` umumnya memerlukan setidaknya hak akses `ALTER` untuk 
 
 ## Compability
 
-| Fitur | Kompatibilitas |
-| --- | --- |
-| Klausa `MATCH` pada foreign key | Diterima untuk kompatibilitas dengan DBMS lain, tetapi tidak berarti apa pun di MariaDB |
-| `RESTRICT` dan `CASCADE` pada `DROP COLUMN` | Diizinkan untuk mempermudah porting, tetapi tidak melakukan apa pun |
-| Replikasi lebih cepat | Mulai MariaDB 10.8 |
-| `ALGORITHM=COPY` dengan `LOCK=NONE` | Sebagian besar operasi, mulai MariaDB 11.2 |
-| `CONVERT PARTITION` dan `EXCHANGE PARTITION` | Mulai MariaDB 11.4 |
-| Variabel `alter_algorithm` | Dihapus di MariaDB 11.5 |
-| Atomic `ALTER TABLE` | Sebagian besar engine, termasuk InnoDB, MyRocks, MyISAM, dan Aria |
-| `IMPORT TABLESPACE` | Hanya tabel InnoDB |
+- Klausa `MATCH` pada foreign key: Diterima untuk kompatibilitas dengan DBMS lain, tetapi tidak berarti apa pun di MariaDB
+- `RESTRICT` dan `CASCADE` pada `DROP COLUMN`: Diizinkan untuk mempermudah porting, tetapi tidak melakukan apa pun
+- Replikasi lebih cepat: Mulai MariaDB 10.8
+- `ALGORITHM=COPY` dengan `LOCK=NONE`: Sebagian besar operasi, mulai MariaDB 11.2
+- `CONVERT PARTITION` dan `EXCHANGE PARTITION`: Mulai MariaDB 11.4
+- Variabel `alter_algorithm`: Dihapus di MariaDB 11.5
+- Atomic `ALTER TABLE`: Sebagian besar engine, termasuk InnoDB, MyRocks, MyISAM, dan Aria
+- `IMPORT TABLESPACE`: Hanya tabel InnoDB
 
 ## Reference
-
----
+Alter table | server | MariaDB documentation. (2026). Mariadb.Com. https://mariadb.com/docs/server/reference/sql-statements/data-definition/alter/alter-table
