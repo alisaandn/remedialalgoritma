@@ -38,7 +38,7 @@ Saat menambahkan indeks `UNIQUE` pada kolom yang memiliki nilai duplikat, muncul
 | `FORCE` | Membangun ulang (rebuild) tabel |
 | `DISCARD` / `IMPORT TABLESPACE` | Membuang atau mengimpor tablespace InnoDB |
 
-### IF EXISTS dan IF NOT EXISTS
+**IF EXISTS dan IF NOT EXISTS**
 
 Klausa ini membuat query tidak melaporkan error saat kondisinya terpicu. Yang muncul adalah warning, lalu `ALTER` lanjut ke klausa berikutnya.
 
@@ -47,7 +47,7 @@ CREATE TABLE t (i INT);
 ALTER TABLE IF EXISTS t RENAME COLUMN IF EXISTS i TO k;
 ```
 
-### Perilaku foreign key
+**Perilaku foreign key**
 
 | Opsi `ON DELETE` / `ON UPDATE` | Perilaku |
 | --- | --- |
@@ -57,7 +57,7 @@ ALTER TABLE IF EXISTS t RENAME COLUMN IF EXISTS i TO k;
 | `SET NULL` | Field foreign key di tabel child diatur ke `NULL` |
 | `SET DEFAULT` | Hanya diimplementasikan pada storage engine lama PBXT |
 
-### ALGORITHM
+**ALGORITHM**
 
 | Nilai | Perilaku |
 | --- | --- |
@@ -67,7 +67,7 @@ ALTER TABLE IF EXISTS t RENAME COLUMN IF EXISTS i TO k;
 | `NOCOPY` | Tidak membangun ulang clustered index; error jika tidak didukung |
 | `INSTANT` | Tidak memodifikasi file data; error jika tidak didukung |
 
-### LOCK
+**LOCK**
 
 | Nilai | Perilaku |
 | --- | --- |
