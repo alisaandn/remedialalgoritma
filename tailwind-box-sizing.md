@@ -72,8 +72,18 @@ Varian responsif dapat digunakan untuk menerapkan utility box-sizing pada breakp
 </div>
 ```
 
-# Technical Summary
+## Security and Privacy
+---
 
-Utility Box Sizing mengatur cara browser menghitung ukuran elemen melalui `box-border` dan `box-content`. `box-border` memasukkan padding dan border ke dalam ukuran yang ditentukan, sedangkan `box-content` menambahkannya di luar ukuran content. Utility ini dapat diterapkan secara responsif dan dikustomisasi melalui konfigurasi `variants` atau dinonaktifkan melalui `corePlugins` pada `tailwind.config.js`.
+## Technical Summary
+---
 
-# Reference
+## Spesifications
+---
+
+## Compability
+
+HTML : CSS diterapkan pada elemen link `<a>`
+
+## Reference
+Box sizing - tailwind CSS. (2025). Tailwindcss.Com. https://v2.tailwindcss.com/docs/box-sizing
