@@ -1,5 +1,5 @@
 ---
-date: 28-12-2026
+date: 2026-12-29T09:00:00+07:00
 title: CSS Links
 group: CSS
 sorts: 2
@@ -10,97 +10,10 @@ description: Styling HTML links with CSS
 
 ## General
 
-**1. Menambahkan Icon**
+Link HTML dapat diberi gaya dengan berbagai properti CSS, seperti `color`, `text-decoration`, `background-color`, `font-size`, `font-weight`, dan `font-family`.
 
-- Icon dapat ditambahkan ke halaman HTML menggunakan **icon library**.
-- Cukup tambahkan nama class icon ke elemen HTML seperti `<i>` atau `<span>`.
-- Icon berbentuk vektor sehingga dapat diperbesar atau diperkecil tanpa kehilangan kualitas.
-- Tampilan icon dapat dikustomisasi menggunakan CSS, seperti ukuran, warna, dan bayangan.
+Link juga dapat diberi gaya berbeda sesuai statusnya, yaitu `:link`, `:visited`, `:hover`, dan `:active`. Properti `text-decoration` paling sering digunakan untuk menghapus garis bawah, sedangkan `background-color` digunakan untuk memberi warna latar pada link.
 
-**2. Jenis Icon Library**
-
-**a. Font Awesome**
-
-- Untuk menggunakan Font Awesome, tambahkan kode `<script>` pada bagian `<head>` HTML.
-- Contoh:
-
-```html
-<script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
-```
-
-\- Penggunaan:
-
-```html
-<i class="fas fa-cloud"></i>
-<i class="fas fa-heart"></i>
-<i class="fas fa-car"></i>
-```
-
-**b. Bootstrap Icons (Glyphicons)**
-
-- Untuk menggunakan Bootstrap Icons, tambahkan link CSS Bootstrap pada bagian `<head>`.
-- Tidak perlu mengunduh atau menginstal library secara terpisah.
-- Contoh:
-
-```html
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-```
-
-\- Penggunaan:
-
-```html
-<i class="glyphicon glyphicon-cloud"></i>
-<i class="glyphicon glyphicon-user"></i>
-```
-
-**c. Google Icons (Material Icons)**
-
-- Untuk menggunakan Google Icons, tambahkan link CSS Material Icons pada bagian `<head>`.
-- Tidak perlu mengunduh atau menginstal library secara terpisah.
-- Contoh:
-
-```html
-<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-```
-
-\- Penggunaan:
-
-```html
-<i class="material-icons">cloud</i>
-<i class="material-icons">favorite</i>
-<i class="material-icons">attachment</i>
-```
-
-**3. Mengatur Tampilan Icon**
-
-Icon dapat dikustomisasi menggunakan CSS, antara lain:
-
-- `color`: mengubah warna icon.
-- `font-size`: mengubah ukuran icon.
-
-Contoh:
-
-```html
-<!-- Icon hati berwarna merah -->
-<i class="fas fa-heart" style="color: red;"></i>
-
-<!-- Icon pengguna berukuran besar -->
-<i class="glyphicon glyphicon-user" style="font-size: 40px;"></i>
-```
-
-**4. Menambahkan Icon pada Elemen HTML**
-
-Icon juga dapat digunakan bersama elemen HTML lainnya, seperti teks dan tombol.
-
-Contoh:
-
-```html
-<!-- Icon dengan teks -->
-<p><i class="material-icons">attachment</i> Lampiran</p>
-
-<!-- Icon di dalam tombol -->
-<button><i class="material-icons">traffic</i> Lalu lintas</button>
-```
 ## Attribute
 
 - **`:link`:** link yang belum dikunjungi.
@@ -176,17 +89,18 @@ a:hover { font-size: 150%; cursor: pointer; }
 ```
 
 ## Security and Privacy
----
 
 ## Technical Summary
----
+
+- `:hover` harus ditulis setelah `:link` dan `:visited`.
+- `:active` harus ditulis setelah `:hover`.
 
 ## Spesifications
----
 
 ## Compability
 
-HTML : CSS diterapkan pada elemen link `<a>`
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| HTML | CSS diterapkan pada elemen link `<a>` |
 
 ## Reference
-CSS icons. (n.d.). Www.W3schools.Com. Retrieved December 29, 2026, from https://www.w3schools.com/css/css_icons.asp
