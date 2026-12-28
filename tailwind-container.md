@@ -7,22 +7,22 @@ owner: Alisa Andini Berliana Fitri
 description: Documentation about the Container utility in Tailwind CSS
 ---
 
-# General
+## General
 
 Container merupakan utility Tailwind CSS yang mengatur lebar maksimum suatu elemen agar menyesuaikan dengan breakpoint atau titik pemecahan layar yang sedang aktif. Utility ini berguna untuk membuat tata letak berdasarkan ukuran layar tertentu, bukan hanya mengikuti lebar viewport secara fleksibel.
 
 Kelas `container` tidak secara otomatis menempatkan elemen di tengah dan tidak memiliki padding horizontal bawaan. Untuk menempatkannya di tengah, gunakan `mx-auto`, sedangkan untuk menambahkan padding horizontal, gunakan `px-{size}`. Container juga mendukung varian responsif, seperti `md:container`, sehingga perilakunya dapat diterapkan mulai breakpoint tertentu.
 
-# Attribute
+## Attribute
 
-## Penggunaan
+### Penggunaan
 
 - `container`: mengatur lebar maksimum elemen berdasarkan breakpoint yang aktif.
 - `mx-auto`: menempatkan container di tengah secara horizontal.
 - `px-{size}`: menambahkan padding horizontal sesuai ukuran yang ditentukan.
 - `md:container`: menerapkan perilaku container mulai breakpoint `md` ke atas.
 
-## Penyesuaian
+### Penyesuaian
 
 Pengaturan Container dapat disesuaikan melalui `tailwind.config.js`:
 
@@ -32,9 +32,9 @@ Pengaturan Container dapat disesuaikan melalui `tailwind.config.js`:
 - **Disable responsive variants**: mengatur `container: []` pada bagian `variants` menonaktifkan varian responsif Container.
 - **Disable completely**: mengatur `container: false` pada bagian `corePlugins` menonaktifkan utility Container sepenuhnya.
 
-# Example
+## Example
 
-## 1. Container di tengah
+### 1. Container di tengah
 
 ```html
 <div class="container mx-auto bg-blue-200">
@@ -42,7 +42,7 @@ Pengaturan Container dapat disesuaikan melalui `tailwind.config.js`:
 </div>
 ```
 
-## 2. Container dengan padding horizontal
+### 2. Container dengan padding horizontal
 
 ```html
 <div class="container mx-auto px-4 bg-green-200">
@@ -50,7 +50,7 @@ Pengaturan Container dapat disesuaikan melalui `tailwind.config.js`:
 </div>
 ```
 
-## 3. Container responsif
+### 3. Container responsif
 
 ```html
 <div class="md:container md:mx-auto bg-yellow-200">
@@ -58,7 +58,7 @@ Pengaturan Container dapat disesuaikan melalui `tailwind.config.js`:
 </div>
 ```
 
-## 4. Container di tengah secara default
+### 4. Container di tengah secara default
 
 ```javascript
 module.exports = {
@@ -70,7 +70,7 @@ module.exports = {
 }
 ```
 
-## 5. Padding default berdasarkan ukuran layar
+### 5. Padding default berdasarkan ukuran layar
 
 ```javascript
 module.exports = {
@@ -85,9 +85,20 @@ module.exports = {
   },
 }
 ```
+## Security and Privacy
+---
 
-# Technical Summary
+## Technical Summary
+---
 
-Utility Container mengatur lebar maksimum elemen berdasarkan breakpoint Tailwind CSS. Pengaturan tambahan seperti posisi tengah dan padding horizontal dapat diterapkan melalui utility `mx-auto` dan `px-{size}`, atau diatur secara default melalui konfigurasi `tailwind.config.js`. Container juga mendukung pengaturan responsif serta opsi untuk menonaktifkan varian atau utility-nya.
+## Spesifications
+---
+
+## Compability
+
+HTML : CSS diterapkan pada elemen link `<a>`
+
+## Reference
+Container - tailwind CSS. (2025). Tailwindcss.Com. https://v2.tailwindcss.com/docs/container
 
 # Reference
