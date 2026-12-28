@@ -28,11 +28,8 @@ RENAME TABLE[S] [IF EXISTS] tbl_name
 Huruf `S` pada `TABLES` tidak berpengaruh, baik untuk satu maupun beberapa tabel.
 
 Klausa
-
-| Klausa | Fungsi |
-| --- | --- |
-| `IF EXISTS` | Tidak menampilkan error jika tabel yang akan diubah namanya tidak ada |
-| `WAIT` / `NOWAIT` | Mengatur batas waktu tunggu lock |
+`IF EXISTS` : Tidak menampilkan error jika tabel yang akan diubah namanya tidak ada
+`WAIT` / `NOWAIT` : Mengatur batas waktu tunggu lock
 
 Mengganti tabel dengan tabel kosong
 
