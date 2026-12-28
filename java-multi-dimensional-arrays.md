@@ -1,38 +1,176 @@
 ---
-date: 2026-12-28T22:12:00+07:00
+date: 28-12-2026
 title: Java Multi-Dimensional Arrays
 group: Java
-sorts: 4
+sorts: 19
 terms: programing
 owner: Alisa Andini Berliana Fitri
 description: Working with arrays of arrays in Java, including access, modification and loops
 ---
 
 ## General
+Multidimensional Array adalah array yang berisi array lain. Digunakan untuk menyimpan data dalam bentuk tabel yang memiliki baris (*rows*) dan kolom (*columns*).
 
-Multidimensional array adalah array yang berisi array lain, dan dapat digunakan untuk menyimpan data dalam bentuk tabel dengan baris dan kolom. Pada array dua dimensi, setiap baris ditulis di dalam kurung kurawalnya sendiri.
+**1. Membuat Array Dua Dimensi (2D Array)**
 
-Untuk mengakses atau mengubah elemen diperlukan dua indeks: yang pertama untuk baris dan yang kedua untuk kolom, keduanya dimulai dari 0. Setiap baris boleh memiliki panjang yang berbeda. Semua elemen dapat dikunjungi dengan perulangan `for` atau `for-each` bertingkat.
-
-## Attribute
-
-### Deklarasi dan ilustrasi
+Gunakan dua pasang tanda kurung siku `[][]`. Setiap baris ditulis dalam kurung kurawal `{}`.
 
 ```java
-int[][] myNumbers = { {1, 4, 2}, {3, 6, 8} };
+int[][] myNumbers = {
+    {1, 4, 2},
+    {3, 6, 8}
+};
 ```
 
-| | Kolom 0 | Kolom 1 | Kolom 2 |
-| --- | --- | --- | --- |
-| Baris 0 | 1 | 4 | 2 |
-| Baris 1 | 3 | 6 | 8 |
+| Indeks Baris | Kolom 0 | Kolom 1 | Kolom 2 |
+| ------------ | ------- | ------- | ------- |
+| Baris 0      | 1       | 4       | 2       |
+| Baris 1      | 3       | 6       | 8       |
 
-### Panjang baris dan kolom
+- Baris pertama: `{1, 4, 2}`
+- Baris kedua: `{3, 6, 8}`
 
-| Ekspresi | Hasil |
-| --- | --- |
-| `myNumbers.length` | Jumlah baris |
-| `myNumbers[0].length` | Jumlah kolom pada baris 0 |
+**2. Mengakses Elemen (Access Elements)**
+
+Gunakan dua indeks: indeks pertama untuk baris dan indeks kedua untuk kolom.
+
+**Sintaks:**
+
+```java
+namaArray[indeksBaris][indeksKolom]
+```
+
+Contoh 1:
+
+```java
+int[][] myNumbers = {
+    {1, 4, 2},
+    {3, 6, 8}
+};
+
+System.out.println(myNumbers[1][2]);
+```
+
+Output:
+
+```plaintext
+8
+```
+
+Contoh 2:
+
+```java
+System.out.println(myNumbers[0][1]);
+```
+
+Output:
+
+```plaintext
+4
+```
+
+**Catatan:** Indeks array dimulai dari `0`.
+
+**3. Mengubah Nilai Elemen (Change Element Values)**
+
+Gunakan indeks baris dan kolom untuk mengubah nilai elemen.
+
+Contoh:
+
+```java
+int[][] myNumbers = {
+    {1, 4, 2},
+    {3, 6, 8}
+};
+
+myNumbers[1][2] = 9;
+
+System.out.println(myNumbers[1][2]);
+```
+
+Output:
+
+```plaintext
+9
+```
+
+**4. Mengetahui Jumlah Baris dan Kolom (Rows and Columns)**
+
+- `namaArray.length`: Menghitung jumlah baris.
+- `namaArray[indeksBaris].length`: Menghitung jumlah elemen pada baris tertentu.
+
+Contoh:
+
+```java
+int[][] myNumbers = {
+    {1, 4, 2},
+    {3, 6, 8, 5, 2}
+};
+
+System.out.println("Rows: " + myNumbers.length);
+System.out.println("Cols in row 0: " + myNumbers[0].length);
+System.out.println("Cols in row 1: " + myNumbers[1].length);
+```
+
+Output:
+
+```plaintext
+Rows: 2
+Cols in row 0: 3
+Cols in row 1: 5
+```
+
+**Catatan:** Setiap baris dalam array dua dimensi boleh memiliki jumlah elemen yang berbeda.
+
+**5. Melakukan Perulangan pada Array Multidimensi (Loop Through a Multidimensional Array)**
+
+**a. Menggunakan Nested `for` Loop**
+
+Perulangan `for` di dalam `for` untuk mengakses setiap elemen berdasarkan indeks baris dan kolom.
+
+```java
+for (int row = 0; row < myNumbers.length; row++) {
+    for (int col = 0; col < myNumbers[row].length; col++) {
+        System.out.println(
+            "myNumbers[" + row + "][" + col + "] = "
+            + myNumbers[row][col]
+        );
+    }
+}
+```
+
+**b. Menggunakan Nested `for-each` Loop**
+
+Perulangan `for-each` di dalam `for-each` untuk mengakses seluruh elemen tanpa menggunakan indeks secara langsung.
+
+```java
+int[][] myNumbers = {
+    {1, 4, 2},
+    {3, 6, 8, 5, 2}
+};
+
+for (int[] row : myNumbers) {
+    for (int num : row) {
+        System.out.println(num);
+    }
+}
+```
+
+Output:
+
+```plaintext
+1
+4
+2
+3
+6
+8
+5
+2
+```
+
+## Attribute
+---
 
 ## Example
 
@@ -103,7 +241,7 @@ for (int[] row : myNumbers) {
 
 ## Technical Summary
 
-Array dua dimensi diakses dengan pola `array[baris][kolom]`, dan panjang setiap baris tidak harus sama.
+---
 
 ## Spesifications
 
@@ -115,4 +253,4 @@ Array dua dimensi diakses dengan pola `array[baris][kolom]`, dan panjang setiap 
 
 ## Reference
 
----
+W3schools. (nd). Array multidimensi Java . Www.W3schools.Com. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/java/java_arrays_multi.asp
