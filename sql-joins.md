@@ -2,7 +2,7 @@
 date: 2026-12-28T20:38:00+07:00
 title: SQL Joins
 group: SQL
-sorts: 2
+sorts: 27
 terms: programing
 owner: Alisa Andini Berliana Fitri
 description: Combining rows from two or more tables using SQL JOIN clauses
@@ -19,8 +19,6 @@ Jenis-jenis `JOIN` dalam SQL:
 - `RIGHT (OUTER) JOIN`: mengembalikan semua baris dari tabel kanan, dan hanya baris yang cocok dari tabel kiri
 - `FULL (OUTER) JOIN`: mengembalikan semua baris jika terdapat kecocokan di tabel kiri maupun kanan
 
-## Attribute
-
 ### Hubungan antar tabel
 
 Sebuah pesanan di tabel `Pesanan`:
@@ -35,7 +33,7 @@ Seorang pelanggan di tabel `Pelanggan`:
 | --- | --- | --- | --- |
 | 2 | Ana Trujillo Emparedados y helados | Ana Trujillo | Meksiko |
 
-Kolom `IDPelanggan` di tabel `Pesanan` merujuk ke kolom `IDPelanggan` di tabel `Pelanggan`. Kolom inilah yang menghubungkan kedua tabel.
+Kolom `IDPelanggan` di tabel `Pesanan` mangacu ke kolom `IDPelanggan` di tabel `Pelanggan`. Kolom inilah yang menghubungkan kedua tabel.
 
 ### Contoh hasil INNER JOIN
 
@@ -52,6 +50,9 @@ INNER JOIN Pelanggan ON Pesanan.IDPelanggan = Pelanggan.IDPelanggan;
 | 10383 | Around the Horn | 1996-11-15 |
 | 10355 | Around the Horn | 1996-12-16 |
 | 10278 | Berglunds snabbköp | 1996-12-16 |
+
+## Attribute
+---
 
 ## Example
 
@@ -118,11 +119,10 @@ INNER JOIN Pelanggan AS c ON o.IDPelanggan = c.IDPelanggan;
 ---
 
 ## Compability
-
-| Perintah | MySQL | SQL Server | Oracle | PostgreSQL |
-| --- | --- | --- | --- | --- |
-| `FULL OUTER JOIN` | Tidak bisa | Bisa | Bisa | Bisa |
+### Kompatibilitas Dialek SQL
+SQL JOIN adalah fitur fundamental dalam SQL yang tersedia di hampir semua sistem manajemen basis data relasional (RDBMS), termasuk namun tidak terbatas pada MySQL, PostgreSQL, Oracle Database, SQL Server, SQLite, IBM Db2, dan MariaDB. Sintaks spesifik serta perilakunya dapat sedikit berbeda di tiap sistem basis data, namun konsep penggabungan tabel bersifat universal dalam SQL.
 
 ## Reference
 
----
+W3Schools. (2025). SQL joins . W3schools.Com. https://www.w3schools.com/sql/sql_join.asp
+Hightouch. (29 Desember 2023). SQL join - sintaks, kasus penggunaan, dan contoh . Hightouch.Com. https://hightouch.com/sql-dictionary/sql-join
