@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T09:00:00+07:00
+date: 28-12-2026
 title: CSS Icons
 group: CSS
 sorts: 1
@@ -10,17 +10,102 @@ description: Adding icons to HTML pages with Font Awesome, Bootstrap, and Google
 
 ## General
 
-Ikon dapat ditambahkan ke halaman HTML dengan mudah menggunakan *icon library*, yaitu dengan menambahkan nama kelas ikon ke elemen HTML *inline* seperti `<i>` atau `<span>`. Ikon tersebut berupa vektor yang dapat diskalakan dan dikustomisasi dengan CSS, misalnya ukuran, warna, dan bayangan.
+## **CSS – Icons**
 
-*Icon library* yang dibahas adalah Font Awesome, Bootstrap (Glyphicons), dan Google Icons. Ketiganya dipasang dengan menambahkan kode pada bagian `<head>` halaman HTML.
+**1. Menambahkan Icon**
+
+- Icon dapat ditambahkan ke halaman HTML menggunakan **icon library**.
+- Cukup tambahkan nama class icon ke elemen HTML seperti `<i>` atau `<span>`.
+- Icon berbentuk vektor sehingga dapat diperbesar atau diperkecil tanpa kehilangan kualitas.
+- Tampilan icon dapat dikustomisasi menggunakan CSS, seperti ukuran, warna, dan bayangan.
+
+**2. Jenis Icon Library**
+
+**a. Font Awesome**
+
+- Untuk menggunakan Font Awesome, tambahkan kode `<script>` pada bagian `<head>` HTML.
+- Contoh:
+
+```html
+<script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+```
+
+\- Penggunaan:
+
+```html
+<i class="fas fa-cloud"></i>
+<i class="fas fa-heart"></i>
+<i class="fas fa-car"></i>
+```
+
+**b. Bootstrap Icons (Glyphicons)**
+
+- Untuk menggunakan Bootstrap Icons, tambahkan link CSS Bootstrap pada bagian `<head>`.
+- Tidak perlu mengunduh atau menginstal library secara terpisah.
+- Contoh:
+
+```html
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+```
+
+\- Penggunaan:
+
+```html
+<i class="glyphicon glyphicon-cloud"></i>
+<i class="glyphicon glyphicon-user"></i>
+```
+
+**c. Google Icons (Material Icons)**
+
+- Untuk menggunakan Google Icons, tambahkan link CSS Material Icons pada bagian `<head>`.
+- Tidak perlu mengunduh atau menginstal library secara terpisah.
+- Contoh:
+
+```html
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+```
+
+\- Penggunaan:
+
+```html
+<i class="material-icons">cloud</i>
+<i class="material-icons">favorite</i>
+<i class="material-icons">attachment</i>
+```
+
+**3. Mengatur Tampilan Icon**
+
+Icon dapat dikustomisasi menggunakan CSS, antara lain:
+
+- `color`: mengubah warna icon.
+- `font-size`: mengubah ukuran icon.
+
+Contoh:
+
+```html
+<!-- Icon hati berwarna merah -->
+<i class="fas fa-heart" style="color: red;"></i>
+
+<!-- Icon pengguna berukuran besar -->
+<i class="glyphicon glyphicon-user" style="font-size: 40px;"></i>
+```
+
+**4. Menambahkan Icon pada Elemen HTML**
+
+Icon juga dapat digunakan bersama elemen HTML lainnya, seperti teks dan tombol.
+
+Contoh:
+
+```html
+<!-- Icon dengan teks -->
+<p><i class="material-icons">attachment</i> Lampiran</p>
+
+<!-- Icon di dalam tombol -->
+<button><i class="material-icons">traffic</i> Lalu lintas</button>
+```
 
 ## Attribute
-
-| Library | Cara memasang | Contoh penulisan |
-| --- | --- | --- |
-| Font Awesome | Kode dari fontawesome.com di `<head>` | `<i class="fas fa-cloud"></i>` |
-| Bootstrap (Glyphicons) | `<link>` Bootstrap 3.3.7 di `<head>` | `<i class="glyphicon glyphicon-cloud"></i>` |
-| Google Icons | `<link>` Material Icons di `<head>` | `<i class="material-icons">cloud</i>` |
+---
 
 ## Example
 
@@ -107,3 +192,4 @@ Ikon di dalam tombol (Google Icons)
 | CSS | Ukuran, warna, dan bayangan ikon dapat dikustomisasi |
 
 ## Reference
+CSS icons. (n.d.). Www.W3schools.Com. Retrieved December 29, 2026, from https://www.w3schools.com/css/css_icons.asp
