@@ -30,6 +30,7 @@ Objek `process` digunakan untuk mengakses informasi proses Node.js.
 - `process.memoryUsage()`: Menampilkan penggunaan memori.
 - `process.argv`: Menampilkan argumen command line.
 
+Contoh:
 ```javascript
 console.log(process.pid);
 console.log(process.platform);
@@ -45,6 +46,7 @@ Menghentikan program menggunakan `process.exit()`.
 - `process.exit(1)`: Program berhenti karena error.
 - `beforeExit`: Event yang dijalankan sebelum proses benar-benar keluar.
 
+Contoh:
 ```javascript
 process.exit(0);
 ```
@@ -57,6 +59,7 @@ Menangani sinyal dan event sistem pada proses Node.js.
 - `SIGTERM`: Menangani permintaan penghentian proses.
 - `uncaughtException`: Menangani error yang tidak tertangkap.
 
+Contoh:
 ```javascript
 // Menangani Ctrl+C
 process.on('SIGINT', () => {
@@ -67,10 +70,11 @@ process.on('SIGINT', () => {
 
 **5. Process Managers**
 
-*Process manager* digunakan untuk menjaga aplikasi tetap berjalan dan memudahkan pemantauan. Salah satu yang populer adalah **PM2**.
+Process manager digunakan untuk menjaga aplikasi tetap berjalan dan memudahkan pemantauan. Salah satu yang populer adalah PM2.
 
 **Instalasi PM2**
 
+input ini:
 ```bash
  npm install -g pm2
 ```
@@ -99,10 +103,11 @@ const port = process.env.PORT || 3000;
 - `process.env`: Mengakses variabel lingkungan.
 - `||`: Memberikan nilai default jika variabel belum tersedia.
 
-**Menggunakan file&#x20;**`.env`
+**Menggunakan file `.env`**
 
 Instal package:
 
+input ini:
 ```bash
 npm install dotenv
 ```
@@ -170,7 +175,7 @@ const endUsage = process.cpuUsage(startUsage);
 console.log(endUsage);
 ```
 
-**Poin Penting**
+**Poin Penting** (ada pada web)
 
 - **Process Object**: Mengakses informasi sistem dan proses.
 - **Process Control**: Mengelola siklus hidup aplikasi.
