@@ -2,7 +2,7 @@
 date: 2026-12-28T20:38:00+07:00
 title: SQL Alias
 group: SQL
-sorts: 1
+sorts: 26
 terms: programing
 owner: Alisa Andini Berliana Fitri
 description: Using aliases to give temporary names to columns and tables in SQL
@@ -21,9 +21,7 @@ Alias berguna ketika:
 - Nama kolom panjang atau sulit dibaca
 - Dua kolom atau lebih digabungkan menjadi satu
 
-## Attribute
-
-### Syntax
+**Syntax**
 
 Alias untuk kolom:
 
@@ -39,17 +37,12 @@ SELECT nama_kolom(s)
 FROM nama_tabel AS nama_alias;
 ```
 
-### Demo Database
+## Attribute
 
-Data dari tabel `Pelanggan` yang digunakan dalam contoh:
-
-| IDPelanggan | NamaPelanggan | NamaKontak | Alamat | Kota | KodePos | Negara |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Alfreds Futterkiste | Maria Anders | Obere Str. 57 | Berlin | 12209 | Jerman |
-| 2 | Ana Trujillo Emparedados y helados | Ana Trujillo | Avda. de la Constitucion 2222 | Meksiko D.F. | 05021 | Meksiko |
-| 3 | Antonio Moreno Taqueria | Antonio Moreno | Mataderos 2312 | Meksiko D.F. | 05023 | Meksiko |
-| 4 | Around the Horn | Thomas Hardy | 120 Hanover Sq. | London | WA1 1DP | BR |
-| 5 | Berglunds snabbkop | Christina Berglund | Berguvsvagen 8 | Lulea | S-958 22 | Swedia |
+### Parameter Values
+- `column_name`: Nama kolom yang ingin Anda beri alias.
+- `alias_name`: Nama yang ingin Anda tetapkan sebagai alias untuk kolom atau tabel.
+- `table_name`: Nama tabel yang sedang Anda kueri.
 
 ## Example
 
@@ -64,7 +57,7 @@ FROM Pelanggan;
 
 ### code snipet 2
 
-**Alias yang mengandung spasi.** Alias diapit tanda kutip ganda. SQL Server juga menerima kurung siku.
+**Alias yang mengandung spasi.** Alias diapit tanda kutip ganda.
 
 ```sql
 SELECT NamaProduk AS "Produk Terbaik Saya"
@@ -108,21 +101,16 @@ ORDER BY JumlahPelanggan DESC;
 
 ## Technical Summary
 
-Alias dibuat dengan kata kunci `AS` dan hanya berlaku selama query dijalankan. Penulisan alias dan penggabungan kolom dapat berbeda antar sistem database.
+---
 
 ## Spesifications
 
 ---
 
 ## Compability
-
-| Kebutuhan | Sistem database | Penulisan |
-| --- | --- | --- |
-| Alias dengan spasi | Tergantung sistem database | `[ ]` atau `" "`, sebagian hanya mengizinkan salah satunya |
-| Menggabungkan kolom | SQL Server | `Alamat + ', ' + Kota` |
-| Menggabungkan kolom | MySQL | `CONCAT(Alamat, ', ', Kota)` |
-| Menggabungkan kolom | Oracle | `Alamat \|\| ', ' \|\| Kota` |
+### Kompatibilitas Dialek SQL
+Alias SQL didukung di sebagian besar dialek SQL utama, termasuk namun tidak terbatas pada MySQL, PostgreSQL, SQLite, SQL Server, Oracle, IBM Db2, Teradata, dan lainnya[cite: 1]. Selalu rujuk dokumentasi spesifik dari sistem manajemen basis data (DBMS) SQL yang Anda gunakan untuk mengetahui sintaks unik atau batasan terkait alias[cite: 1].
 
 ## Reference
-
----
+W3Schools. (2019). Alias ​​SQL . W3schools.Com. https://www.w3schools.com/sql/sql_alias.asp
+Hightouch. (29 Desember 2023). Alias ​​SQL - sintaks, kasus penggunaan, dan contoh . Hightouch.Com. https://hightouch.com/sql-dictionary/sql-aliases
