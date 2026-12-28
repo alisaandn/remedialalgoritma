@@ -2,7 +2,7 @@
 date: 18-12-2026
 title: Loop Through an Array
 group: Java
-sorts: 2
+sorts: 19
 terms: programing
 owner: Alisa Andini Berliana Fitri
 description: Iterating over array elements with for and for-each loops in Java
