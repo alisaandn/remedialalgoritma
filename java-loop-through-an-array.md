@@ -42,7 +42,7 @@ Penjelasan:
 - `i++`: Nilai indeks bertambah satu setiap perulangan.
 - `cars[i]`: Mengakses elemen berdasarkan indeks yang sedang diperiksa.
 
-Dengan demikian, setiap elemen array akan ditampilkan satu per satu sampai seluruh elemen selesai diakses.
+Nantinya setiap elemen array akan ditampilkan satu per satu sampai seluruh elemen selesai diakses.
 
 **2. Menghitung Jumlah Elemen Array (Calculate the Sum of Elements)**
 
@@ -142,7 +142,7 @@ Penjelasan:
 - `i + 1` digunakan agar nomor kursi dimulai dari `1`, bukan `0`.
 - `seats[i]` mengambil nama orang berdasarkan indeks tersebut.
 
-Dengan demikian, program dapat menampilkan nomor kursi sekaligus nama orang yang menempatinya.
+kemudian nanti program dapat menampilkan nomor kursi sekaligus nama orang yang menempatinya.
 
 **Catatan penting:**
 
