@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T22:12:00+07:00
+date: 18-12-2026
 title: Loop Through an Array
 group: Java
 sorts: 2
@@ -10,29 +10,147 @@ description: Iterating over array elements with for and for-each loops in Java
 
 ## General
 
-Elemen array dapat dijelajahi satu per satu menggunakan perulangan `for`, dengan properti `length` untuk menentukan berapa kali perulangan dijalankan. Perulangan juga dapat digunakan untuk menghitung jumlah semua elemen di dalam array.
+Perulangan (*looping*) pada array digunakan untuk mengakses dan memproses setiap elemen secara berurutan. Java menyediakan perulangan `for` dan `for-each` untuk melakukan hal tersebut.
 
-Selain itu ada perulangan `for-each`, yang khusus digunakan untuk menjelajahi elemen array atau struktur data lainnya. `for-each` lebih mudah ditulis dan dibaca, tetapi hanya memberikan nilai, bukan posisinya (indeks).
+**1. Menggunakan Perulangan `for`**
 
-## Attribute
+Perulangan `for` digunakan untuk mengakses setiap elemen array berdasarkan nomor indeksnya. Properti `length` digunakan untuk menentukan jumlah elemen yang akan diperiksa.
 
-### Sintaks for-each
+Contoh Array String:
 
 ```java
-for (type variable : arrayname) {
-  // blok kode yang akan dijalankan
+String[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+
+for (int i = 0; i < cars.length; i++) {
+    System.out.println(cars[i]);
 }
 ```
 
-Tanda titik dua (`:`) dibaca "di dalam", sehingga perulangan ini berarti "untuk setiap variabel di dalam array".
+Contoh Array Integer:
 
-### Perbandingan for dan for-each
+```java
+int[] numbers = {10, 20, 30, 40};
 
-| Kebutuhan | Perulangan yang tepat |
-| --- | --- |
-| Hanya membaca elemen | `for-each` |
-| Membutuhkan indeks | `for` biasa |
-| Mengubah elemen | `for` biasa |
+for (int i = 0; i < numbers.length; i++) {
+    System.out.println(numbers[i]);
+}
+```
+
+Penjelasan:
+- `int i = 0`: Perulangan dimulai dari indeks `0`.
+- `i < cars.length`: Perulangan berjalan selama nilai `i` masih lebih kecil dari jumlah elemen array.
+- `i++`: Nilai indeks bertambah satu setiap perulangan.
+- `cars[i]`: Mengakses elemen berdasarkan indeks yang sedang diperiksa.
+
+Dengan demikian, setiap elemen array akan ditampilkan satu per satu sampai seluruh elemen selesai diakses.
+
+**2. Menghitung Jumlah Elemen Array (Calculate the Sum of Elements)**
+
+Perulangan dapat digunakan untuk menghitung jumlah seluruh nilai yang terdapat dalam array dengan menjumlahkan setiap elemen ke dalam sebuah variabel penampung.
+
+Contoh:
+
+```java
+int[] numbers = {1, 5, 10, 25};
+
+int sum = 0;
+
+for (int i = 0; i < numbers.length; i++) {
+    sum += numbers[i];
+}
+
+System.out.println("The sum is: " + sum);
+```
+
+Output:
+
+```plaintext
+The sum is: 41
+```
+Penjelasan:
+- `int sum = 0`: Membuat variabel penampung dengan nilai awal `0`.
+- `sum += numbers[i]`: Menambahkan setiap nilai elemen array ke dalam `sum`.
+- Setelah seluruh elemen dijumlahkan, hasil akhirnya ditampilkan.
+
+**3. Menggunakan Perulangan `for-each`**
+
+`for-each` merupakan bentuk perulangan yang digunakan untuk mengakses setiap elemen array secara langsung tanpa perlu menggunakan nomor indeks.
+
+**Sintaks:**
+```java
+for (type variable : arrayname) {
+    // blok kode yang dijalankan
+}
+```
+
+Tanda titik dua (`:`) dapat dibaca sebagai *di dalam*. Artinya, perulangan akan mengambil setiap elemen di dalam array dan menyimpannya sementara ke dalam variabel yang ditentukan.
+
+Contoh:
+```java
+String[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+
+for (String car : cars) {
+    System.out.println(car);
+}
+```
+
+Output:
+
+```plaintext
+Volvo
+BMW
+Ford
+Mazda
+```
+
+Penjelasan:
+
+- `String car`: Variabel untuk menampung setiap elemen bertipe String.
+- `: cars`: Mengambil elemen dari array `cars` satu per satu.
+- `System.out.println(car)`: Menampilkan nilai elemen yang sedang diambil.
+
+**Kelebihan:** `for-each` lebih sederhana dan mudah dibaca karena tidak membutuhkan variabel penghitung seperti `i` maupun kondisi `i < cars.length`.
+
+Namun, `for-each` hanya memberikan nilai elemennya secara langsung, bukan nomor indeksnya.
+
+**4. Mengakses Indeks dan Nilai Array Sekaligus**
+
+Jika ingin mengetahui posisi (indeks) sekaligus nilai setiap elemen, gunakan perulangan `for` biasa.
+
+Contoh:
+
+```java
+String[] seats = {"John", "Jenny", "Liam", "Bo"};
+
+for (int i = 0; i < seats.length; i++) {
+    System.out.println("Seat " + (i + 1) + ": " + seats[i]);
+}
+```
+
+Output:
+
+```plaintext
+Seat 1: John
+Seat 2: Jenny
+Seat 3: Liam
+Seat 4: Bo
+```
+
+Penjelasan:
+
+- `i` digunakan untuk mengetahui indeks setiap elemen.
+- `i + 1` digunakan agar nomor kursi dimulai dari `1`, bukan `0`.
+- `seats[i]` mengambil nama orang berdasarkan indeks tersebut.
+
+Dengan demikian, program dapat menampilkan nomor kursi sekaligus nama orang yang menempatinya.
+
+**Catatan penting:**
+
+- Gunakan `for-each` jika hanya ingin membaca atau menampilkan setiap elemen array.
+- Gunakan `for` biasa jika membutuhkan indeks, ingin mengakses elemen berdasarkan posisi, atau mengubah nilai elemen secara langsung melalui indeks.
+
+## Attribute
+---
 
 ## Example
 
@@ -116,4 +234,4 @@ Perulangan `for` memberikan akses ke indeks dan nilai, sedangkan `for-each` hany
 
 ## Reference
 
----
+Java melakukan perulangan melalui array . (nd). Www.W3schools.Com. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/java/java_arrays_loop.asp
